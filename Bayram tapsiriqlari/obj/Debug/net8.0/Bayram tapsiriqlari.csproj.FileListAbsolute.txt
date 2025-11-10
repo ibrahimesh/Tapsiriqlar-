@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\git test 3\dovr ifadeleri\Bayram tapsiriqlari\Bayram tapsiriqlari\bin\Debug\net8.0\Bayram tapsiriqlari.exe
+C:\Users\User\Desktop\git test 3\dovr ifadeleri\Bayram tapsiriqlari\Bayram tapsiriqlari\bin\Debug\net8.0\Bayram tapsiriqlari.deps.json
+C:\Users\User\Desktop\git test 3\dovr ifadeleri\Bayram tapsiriqlari\Bayram tapsiriqlari\bin\Debug\net8.0\Bayram tapsiriqlari.runtimeconfig.json
+C:\Users\User\Desktop\git test 3\dovr ifadeleri\Bayram tapsiriqlari\Bayram tapsiriqlari\bin\Debug\net8.0\Bayram tapsiriqlari.dll
+C:\Users\User\Desktop\git test 3\dovr ifadeleri\Bayram tapsiriqlari\Bayram tapsiriqlari\bin\Debug\net8.0\Bayram tapsiriqlari.pdb
+C:\Users\User\Desktop\git test 3\dovr ifadeleri\Bayram tapsiriqlari\Bayram tapsiriqlari\obj\Debug\net8.0\Bayram tapsiriqlari.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\git test 3\dovr ifadeleri\Bayram tapsiriqlari\Bayram tapsiriqlari\obj\Debug\net8.0\Bayram tapsiriqlari.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\git test 3\dovr ifadeleri\Bayram tapsiriqlari\Bayram tapsiriqlari\obj\Debug\net8.0\Bayram tapsiriqlari.AssemblyInfo.cs
+C:\Users\User\Desktop\git test 3\dovr ifadeleri\Bayram tapsiriqlari\Bayram tapsiriqlari\obj\Debug\net8.0\Bayram tapsiriqlari.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\git test 3\dovr ifadeleri\Bayram tapsiriqlari\Bayram tapsiriqlari\obj\Debug\net8.0\Bayram tapsiriqlari.sourcelink.json
+C:\Users\User\Desktop\git test 3\dovr ifadeleri\Bayram tapsiriqlari\Bayram tapsiriqlari\obj\Debug\net8.0\Bayram tapsiriqlari.dll
+C:\Users\User\Desktop\git test 3\dovr ifadeleri\Bayram tapsiriqlari\Bayram tapsiriqlari\obj\Debug\net8.0\refint\Bayram tapsiriqlari.dll
+C:\Users\User\Desktop\git test 3\dovr ifadeleri\Bayram tapsiriqlari\Bayram tapsiriqlari\obj\Debug\net8.0\Bayram tapsiriqlari.pdb
+C:\Users\User\Desktop\git test 3\dovr ifadeleri\Bayram tapsiriqlari\Bayram tapsiriqlari\obj\Debug\net8.0\Bayram tapsiriqlari.genruntimeconfig.cache
+C:\Users\User\Desktop\git test 3\dovr ifadeleri\Bayram tapsiriqlari\Bayram tapsiriqlari\obj\Debug\net8.0\ref\Bayram tapsiriqlari.dll
